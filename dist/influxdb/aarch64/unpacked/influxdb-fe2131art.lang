@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the InfluxDB TOS 7 Docker application.
+# File name MUST be: influxdb.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core 是为 TerraMaster NAS 打造的高性能时序数据库。使用行协议 API 写入指标、日志和传感器数据，并用 SQL 或 InfluxQL 查询。基于官方 InfluxDB Docker 镜像打包（Apache License 2.0）。没有内置网页界面：该端口提供用于写入和查询数据的 HTTP API。本套件不包含管理令牌：默认启用身份验证，但在您创建第一个操作员令牌之前，API 接受未经身份验证的请求，因此请在首次启动后立即创建操作员令牌，并将本应用保留在本地网络内。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。API 为仅供本地网络使用的纯 HTTP。"
+
+[zh-hk]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core 是為 TerraMaster NAS 打造的高效能時序資料庫。使用行協議 API 寫入指標、日誌和感測器資料，並用 SQL 或 InfluxQL 查詢。基於官方 InfluxDB Docker 映像打包（Apache License 2.0）。沒有內置網頁介面：該連接埠提供用於寫入和查詢資料的 HTTP API。本套件不包含管理權杖：預設啟用身份驗證，但在您建立第一個操作員權杖之前，API 接受未經身份驗證的請求，因此請在首次啟動後立即建立操作員權杖，並將本應用程式保留在本地網絡內。資料儲存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。API 為僅供本地網絡使用的純 HTTP。"
+
+[en-us]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core is a high-performance time-series database for your TerraMaster NAS. Write metrics, logs and sensor data with the line protocol API and query it with SQL or InfluxQL. Packaged from the official InfluxDB Docker image (Apache License 2.0). There is no built-in web interface: the port serves the HTTP API for writing and querying data. No admin token is included: authentication is on by default, but until you create the first operator token the API accepts unauthenticated requests, so create your operator token right after the first start and keep the app on your local network. Data is stored in the TOS data folder, so back it up with the rest of your NAS data. The API is plain HTTP for your local network only."
+
+[ko-kr]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core는 TerraMaster NAS를 위한 고성능 시계열 데이터베이스입니다. 라인 프로토콜 API로 메트릭, 로그, 센서 데이터를 쓰고 SQL 또는 InfluxQL로 조회하세요. 공식 InfluxDB Docker 이미지(Apache License 2.0)를 기반으로 패키징되었습니다. 내장 웹 인터페이스는 없습니다. 이 포트는 데이터 쓰기 및 조회용 HTTP API를 제공합니다. 관리 토큰은 포함되어 있지 않습니다. 인증은 기본적으로 켜져 있지만 첫 번째 운영자 토큰을 만들기 전까지는 API가 인증되지 않은 요청을 받아들이므로, 첫 시작 직후 운영자 토큰을 만들고 앱을 로컬 네트워크 안에서만 사용하세요. 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하세요. API는 로컬 네트워크 전용 일반 HTTP입니다."
+
+[ja-jp]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core は TerraMaster NAS 向けの高性能な時系列データベースです。行プロトコル API でメトリクス、ログ、センサーデータを書き込み、SQL または InfluxQL で照会できます。公式 InfluxDB Docker イメージ（Apache License 2.0）を基にパッケージ化しました。組み込みの Web インターフェースはありません。このポートはデータの書き込みと照会のための HTTP API を提供します。管理トークンは同梱していません。認証は既定で有効ですが、最初のオペレータートークンを作成するまでは API が未認証のリクエストを受け付けるため、初回起動直後にオペレータートークンを作成し、アプリはローカルネットワーク内でのみ使ってください。データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。API はローカルネットワーク専用の平文 HTTP です。"
+
+[de-de]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core ist eine leistungsstarke Zeitreihendatenbank für Ihr TerraMaster NAS. Schreiben Sie Metriken, Logs und Sensordaten über die Line-Protocol-API und fragen Sie sie mit SQL oder InfluxQL ab. Paketiert aus dem offiziellen InfluxDB-Docker-Image (Apache License 2.0). Es gibt keine eingebaute Weboberfläche: Der Port stellt die HTTP-API zum Schreiben und Abfragen von Daten bereit. Es ist kein Admin-Token enthalten: Die Authentifizierung ist standardmäßig aktiviert, aber bis Sie das erste Operator-Token erstellen, akzeptiert die API unauthentifizierte Anfragen — erstellen Sie Ihr Operator-Token daher direkt nach dem ersten Start und betreiben Sie die App nur in Ihrem lokalen Netzwerk. Die Daten liegen im TOS-Datenordner, sichern Sie sie also mit den übrigen NAS-Daten. Die API ist reines HTTP nur für Ihr lokales Netzwerk."
+
+[fr-fr]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core est une base de données de séries temporelles haute performance pour votre TerraMaster NAS. Écrivez des métriques, des journaux et des données de capteurs avec l'API line protocol et interrogez-les en SQL ou InfluxQL. Empaqueté à partir de l'image Docker officielle d'InfluxDB (Apache License 2.0). Il n'y a pas d'interface web intégrée : le port sert l'API HTTP pour écrire et interroger les données. Aucun jeton d'administration n'est inclus : l'authentification est activée par défaut, mais tant que vous n'avez pas créé le premier jeton opérateur, l'API accepte les requêtes non authentifiées — créez donc votre jeton opérateur juste après le premier démarrage et gardez l'application sur votre réseau local. Les données sont stockées dans le dossier de données TOS, sauvegardez-les donc avec le reste des données de votre NAS. L'API est en HTTP simple, pour votre réseau local uniquement."
+
+[it-it]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core è un database di serie temporali ad alte prestazioni per il tuo TerraMaster NAS. Scrivi metriche, log e dati dei sensori con l'API line protocol e interrogali con SQL o InfluxQL. Impacchettato dall'immagine Docker ufficiale di InfluxDB (Apache License 2.0). Non c'è un'interfaccia web integrata: la porta serve l'API HTTP per scrivere e interrogare i dati. Non è incluso alcun token di amministrazione: l'autenticazione è attiva per impostazione predefinita, ma finché non crei il primo token operatore l'API accetta richieste non autenticate, quindi crea il tuo token operatore subito dopo il primo avvio e tieni l'app solo nella tua rete locale. I dati sono archiviati nella cartella dati TOS, quindi esegui il backup insieme al resto dei dati del NAS. L'API è semplice HTTP, solo per la tua rete locale."
+
+[es-es]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core es una base de datos de series temporales de alto rendimiento para su TerraMaster NAS. Escriba métricas, registros y datos de sensores con la API de line protocol y consúltelos con SQL o InfluxQL. Empaquetado a partir de la imagen Docker oficial de InfluxDB (Apache License 2.0). No hay interfaz web integrada: el puerto sirve la API HTTP para escribir y consultar datos. No se incluye ningún token de administración: la autenticación está activada por defecto, pero hasta que cree el primer token de operador, la API acepta solicitudes sin autenticar, así que cree su token de operador justo después del primer inicio y mantenga la aplicación solo en su red local. Los datos se guardan en la carpeta de datos de TOS, así que haga una copia de seguridad junto con el resto de los datos de su NAS. La API es HTTP simple, solo para su red local."
+
+[hu-hu]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "Az InfluxDB 3 Core egy nagy teljesítményű idősoros adatbázis az Ön TerraMaster NAS-ához. Írjon metrikákat, naplókat és szenzoradatokat a line protocol API-val, és kérdezze le őket SQL-lel vagy InfluxQL-lel. A hivatalos InfluxDB Docker-képből csomagolva (Apache License 2.0). Nincs beépített webes felület: a port az adatok írására és lekérdezésére szolgáló HTTP API-t nyújtja. Nincs mellékelve rendszergazdai token: a hitelesítés alapértelmezés szerint be van kapcsolva, de amíg létre nem hozza az első operátori tokent, az API hitelesítetlen kéréseket is elfogad, ezért hozza létre az operátori tokent közvetlenül az első indítás után, és csak a helyi hálózatán használja az alkalmazást. Az adatok a TOS adatmappában vannak, ezért a NAS többi adatával együtt készítsen róluk biztonsági mentést. Az API sima HTTP, csak a helyi hálózatra."
+
+[pl-pl]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core to wydajna baza danych szeregów czasowych dla Twojego TerraMaster NAS. Zapisuj metryki, logi i dane z czujników za pomocą API line protocol i wysyłaj zapytania w SQL lub InfluxQL. Spakowano z oficjalnego obrazu Docker InfluxDB (Apache License 2.0). Nie ma wbudowanego interfejsu internetowego: port udostępnia API HTTP do zapisywania i odpytywania danych. Nie dołączono tokenu administratora: uwierzytelnianie jest domyślnie włączone, ale dopóki nie utworzysz pierwszego tokenu operatora, API akceptuje nieuwierzytelnione żądania, więc utwórz swój token operatora zaraz po pierwszym uruchomieniu i korzystaj z aplikacji tylko w sieci lokalnej. Dane są przechowywane w folderze danych TOS, wykonuj więc ich kopię zapasową razem z pozostałymi danymi NAS. API to zwykłe HTTP, tylko dla sieci lokalnej."
+
+[tr-tr]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core, TerraMaster NAS'ınız için yüksek performanslı bir zaman serisi veritabanıdır. Line protocol API ile metrikleri, günlükleri ve sensör verilerini yazın ve SQL veya InfluxQL ile sorgulayın. Resmi InfluxDB Docker görüntüsünden paketlenmiştir (Apache License 2.0). Yerleşik bir web arayüzü yoktur: bağlantı noktası, veri yazmak ve sorgulamak için HTTP API'sini sunar. Yönetici belirteci dahil değildir: kimlik doğrulama varsayılan olarak açıktır, ancak ilk operatör belirtecini oluşturana kadar API kimliği doğrulanmamış istekleri kabul eder; bu nedenle operatör belirtecinizi ilk başlatmadan hemen sonra oluşturun ve uygulamayı yalnızca yerel ağınızda kullanın. Veriler TOS veri klasöründe saklanır, bu yüzden NAS'ınızdaki diğer verilerle birlikte yedekleyin. API, yalnızca yerel ağınız için düz HTTP'dir."
+
+[ru-ru]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core — высокопроизводительная база данных временных рядов для вашего TerraMaster NAS. Записывайте метрики, журналы и данные датчиков через API line protocol и запрашивайте их с помощью SQL или InfluxQL. Упаковано из официального образа Docker InfluxDB (Apache License 2.0). Встроенного веб-интерфейса нет: порт обслуживает HTTP API для записи и запроса данных. Токен администратора не включён: проверка подлинности включена по умолчанию, но пока вы не создадите первый токен оператора, API принимает запросы без проверки подлинности, поэтому создайте токен оператора сразу после первого запуска и используйте приложение только в локальной сети. Данные хранятся в папке данных TOS, поэтому создавайте их резервные копии вместе с остальными данными NAS. API — обычный HTTP, только для вашей локальной сети."
+
+[pt-pt]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "O InfluxDB 3 Core é uma base de dados de séries temporais de alto desempenho para o seu TerraMaster NAS. Escreva métricas, registos e dados de sensores com a API line protocol e consulte-os com SQL ou InfluxQL. Empacotado a partir da imagem Docker oficial do InfluxDB (Apache License 2.0). Não há interface web incorporada: a porta serve a API HTTP para escrever e consultar dados. Não está incluído nenhum token de administração: a autenticação está ativada por predefinição, mas até criar o primeiro token de operador, a API aceita pedidos não autenticados, por isso crie o seu token de operador logo após o primeiro arranque e mantenha a aplicação apenas na sua rede local. Os dados ficam na pasta de dados do TOS, por isso faça cópias de segurança juntamente com os restantes dados do NAS. A API é HTTP simples, apenas para a sua rede local."
+
+[cs-cz]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core je vysoce výkonná databáze časových řad pro váš TerraMaster NAS. Zapisujte metriky, protokoly a data ze senzorů pomocí rozhraní line protocol API a dotazujte se na ně pomocí SQL nebo InfluxQL. Zabaleno z oficiálního obrazu Docker InfluxDB (Apache License 2.0). Neexistuje žádné vestavěné webové rozhraní: port slouží rozhraní HTTP API pro zápis a dotazování dat. Není přiložen žádný token správce: ověřování je ve výchozím nastavení zapnuté, ale dokud nevytvoříte první token operátora, rozhraní API přijímá neověřené požadavky, proto vytvořte svůj token operátora hned po prvním spuštění a používejte aplikaci pouze ve své místní síti. Data jsou uložena ve složce dat TOS, zálohujte je proto společně s ostatními daty NAS. Rozhraní API je prosté HTTP, pouze pro vaši místní síť."
+
+[da-dk]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core er en højtydende tidsseriedatabase til din TerraMaster NAS. Skriv metrics, logge og sensordata med line protocol-API'en, og forespørg dem med SQL eller InfluxQL. Pakket fra det officielle InfluxDB Docker-image (Apache License 2.0). Der er ingen indbygget webgrænseflade: Porten betjener HTTP API'en til at skrive og forespørge data. Der medfølger ingen admin-token: Godkendelse er som standard slået til, men indtil du opretter den første operatørtoken, accepterer API'en ikke-godkendte forespørgsler, så opret din operatørtoken lige efter første start, og hold appen kun på dit lokale netværk. Data gemmes i TOS-datamappen, så tag sikkerhedskopi af dem sammen med resten af dine NAS-data. API'en er almindelig HTTP, kun til dit lokale netværk."
+
+[nl-nl]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core is een snelle tijdreeksdatabase voor uw TerraMaster NAS. Schrijf metrieken, logboeken en sensorgegevens met de line protocol API en bevraag ze met SQL of InfluxQL. Verpakt uit de officiële InfluxDB Docker-image (Apache License 2.0). Er is geen ingebouwde webinterface: de poort bedient de HTTP API voor het schrijven en opvragen van gegevens. Er is geen admin-token inbegrepen: authenticatie staat standaard aan, maar totdat u het eerste operator-token aanmaakt, accepteert de API niet-geauthenticeerde verzoeken, dus maak uw operator-token direct na de eerste start aan en houd de app alleen op uw lokale netwerk. Gegevens worden opgeslagen in de TOS-gegevensmap, dus maak er een back-up van samen met de rest van uw NAS-gegevens. De API is gewone HTTP, alleen voor uw lokale netwerk."
+
+[nb-no]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core er en tidsseriedatabase med høy ytelse for din TerraMaster NAS. Skriv metrikker, logger og sensordata med line protocol-API-et, og spør dem med SQL eller InfluxQL. Pakket fra det offisielle InfluxDB Docker-bildet (Apache License 2.0). Det finnes ikke noe innebygd webgrensesnitt: Porten betjener HTTP-API-et for å skrive og spørre etter data. Ingen admin-token er inkludert: Autentisering er på som standard, men inntil du oppretter det første operatørtokenet, godtar API-et uautentiserte forespørsler, så opprett operatørtokenet ditt rett etter første oppstart, og hold appen bare på ditt lokale nettverk. Data lagres i TOS-datamappen, så ta sikkerhetskopi av dem sammen med resten av NAS-dataene dine. API-et er ren HTTP, kun for ditt lokale nettverk."
+
+[sv-se]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core är en högpresterande tidsseriedatabas för din TerraMaster NAS. Skriv mätvärden, loggar och sensordata med line protocol-API:et och fråga dem med SQL eller InfluxQL. Paketerad från den officiella InfluxDB Docker-avbildningen (Apache License 2.0). Det finns inget inbyggt webbgränssnitt: Porten betjänar HTTP-API:et för att skriva och fråga efter data. Ingen admin-token ingår: Autentisering är på som standard, men tills du skapar den första operatörstokenen accepterar API:et oautentiserade förfrågningar, så skapa din operatörstoken direkt efter första starten och håll appen bara på ditt lokala nätverk. Data lagras i TOS-datamappen, så säkerhetskopiera dem tillsammans med resten av dina NAS-data. API:et är vanlig HTTP, endast för ditt lokala nätverk."
+
+[el-gr]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "Το InfluxDB 3 Core είναι μια βάση δεδομένων χρονοσειρών υψηλής απόδοσης για το TerraMaster NAS σας. Γράψτε μετρικές, αρχεία καταγραφής και δεδομένα αισθητήρων με το API line protocol και ρωτήστε τα με SQL ή InfluxQL. Συσκευασμένο από την επίσημη εικόνα Docker του InfluxDB (Apache License 2.0). Δεν υπάρχει ενσωματωμένη διεπαφή ιστού: η θύρα εξυπηρετεί το HTTP API για εγγραφή και ερώτηση δεδομένων. Δεν περιλαμβάνεται διακριτικό διαχειριστή: ο έλεγχος ταυτότητας είναι ενεργοποιημένος από προεπιλογή, αλλά μέχρι να δημιουργήσετε το πρώτο διακριτικό χειριστή, το API δέχεται μη επαληθευμένα αιτήματα, οπότε δημιουργήστε το διακριτικό χειριστή σας αμέσως μετά την πρώτη εκκίνηση και κρατήστε την εφαρμογή μόνο στο τοπικό σας δίκτυο. Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφα ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS σας. Το API είναι απλό HTTP, μόνο για το τοπικό σας δίκτυο."
+
+[ro-ro]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core este o bază de date de serii temporale de înaltă performanță pentru TerraMaster NAS-ul dvs. Scrieți metrici, jurnale și date de la senzori cu API-ul line protocol și interogați-le cu SQL sau InfluxQL. Împachetat din imaginea Docker oficială InfluxDB (Apache License 2.0). Nu există o interfață web încorporată: portul servește API-ul HTTP pentru scrierea și interogarea datelor. Nu este inclus niciun token de administrator: autentificarea este activată implicit, dar până când creați primul token de operator, API-ul acceptă cereri neautentificate, așa că creați-vă tokenul de operator imediat după prima pornire și păstrați aplicația doar în rețeaua dvs. locală. Datele sunt stocate în folderul de date TOS, așa că faceți-le copii de siguranță împreună cu restul datelor NAS-ului dvs. API-ul este HTTP simplu, doar pentru rețeaua dvs. locală."
+
+[th-th]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core คือฐานข้อมูลอนุกรมเวลาประสิทธิภาพสูงสำหรับ TerraMaster NAS ของคุณ เขียนเมตริก บันทึก และข้อมูลเซ็นเซอร์ด้วย line protocol API และค้นหาด้วย SQL หรือ InfluxQL บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ InfluxDB (Apache License 2.0) ไม่มีเว็บอินเทอร์เฟซในตัว พอร์ตนี้ให้บริการ HTTP API สำหรับการเขียนและค้นหาข้อมูล ไม่มีโทเค็นผู้ดูแลระบบรวมอยู่ด้วย การตรวจสอบสิทธิ์เปิดอยู่ตามค่าเริ่มต้น แต่จนกว่าคุณจะสร้างโทเค็นผู้ดำเนินการแรก API จะยอมรับคำขอที่ไม่ได้ตรวจสอบสิทธิ์ ดังนั้นให้สร้างโทเค็นผู้ดำเนินการของคุณทันทีหลังจากเริ่มครั้งแรก และใช้แอปเฉพาะในเครือข่ายท้องถิ่นของคุณเท่านั้น ข้อมูลจะถูกเก็บไว้ในโฟลเดอร์ข้อมูล TOS ดังนั้นโปรดสำรองข้อมูลพร้อมกับข้อมูล NAS อื่นๆ ของคุณ API เป็น HTTP ธรรมดา สำหรับเครือข่ายท้องถิ่นของคุณเท่านั้น"
+
+[vi-vn]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core là cơ sở dữ liệu chuỗi thời gian hiệu năng cao cho TerraMaster NAS của bạn. Ghi các chỉ số, nhật ký và dữ liệu cảm biến bằng API line protocol và truy vấn chúng bằng SQL hoặc InfluxQL. Được đóng gói từ image Docker chính thức của InfluxDB (Apache License 2.0). Không có giao diện web tích hợp: cổng này phục vụ API HTTP để ghi và truy vấn dữ liệu. Không bao gồm token quản trị: xác thực được bật theo mặc định, nhưng cho đến khi bạn tạo token vận hành đầu tiên, API sẽ chấp nhận các yêu cầu chưa được xác thực, vì vậy hãy tạo token vận hành của bạn ngay sau lần khởi động đầu tiên và chỉ dùng ứng dụng trong mạng cục bộ của bạn. Dữ liệu được lưu trong thư mục dữ liệu TOS, vì vậy hãy sao lưu chúng cùng với phần còn lại của dữ liệu NAS. API là HTTP thuần túy, chỉ dành cho mạng cục bộ của bạn."
+
+[id-id]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core adalah basis data deret waktu berperforma tinggi untuk TerraMaster NAS Anda. Tulis metrik, log, dan data sensor dengan API line protocol dan kueri dengan SQL atau InfluxQL. Dikemas dari image Docker resmi InfluxDB (Apache License 2.0). Tidak ada antarmuka web bawaan: port ini melayani HTTP API untuk menulis dan mengkueri data. Tidak ada token admin yang disertakan: autentikasi aktif secara default, tetapi hingga Anda membuat token operator pertama, API menerima permintaan yang tidak diautentikasi, jadi buat token operator Anda segera setelah start pertama dan gunakan aplikasi hanya di jaringan lokal Anda. Data disimpan di folder data TOS, jadi cadangkan bersama dengan sisa data NAS Anda. API ini adalah HTTP biasa, hanya untuk jaringan lokal Anda."
+
+[ar-sa]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core هي قاعدة بيانات سلاسل زمنية عالية الأداء لجهاز TerraMaster NAS الخاص بك. اكتب المقاييس والسجلات وبيانات أجهزة الاستشعار باستخدام واجهة برمجة التطبيقات line protocol واستعلم عنها باستخدام SQL أو InfluxQL. تم تجميعها من صورة Docker الرسمية لـ InfluxDB (Apache License 2.0). لا توجد واجهة ويب مضمنة: يوفر المنفذ واجهة برمجة التطبيقات HTTP لكتابة البيانات والاستعلام عنها. لا يتم تضمين رمز مسؤول: المصادقة مفعّلة افتراضيًا، ولكن حتى تنشئ أول رمز مشغّل، تقبل واجهة برمجة التطبيقات الطلبات غير المصادق عليها، لذا أنشئ رمز المشغّل الخاص بك مباشرة بعد التشغيل الأول واحتفظ بالتطبيق على شبكتك المحلية فقط. يتم تخزين البيانات في مجلد بيانات TOS، لذا انسخها احتياطيًا مع بقية بيانات NAS الخاصة بك. واجهة برمجة التطبيقات هي HTTP عادي، لشبكتك المحلية فقط."
+
+[he-il]
+name = "InfluxDB"
+auth = "fe2131-art"
+descript = "InfluxDB 3 Core הוא מסד נתונים של סדרות זמן בעל ביצועים גבוהים עבור ה־TerraMaster NAS שלך. כתוב מדדים, יומנים ונתוני חיישנים עם line protocol API ושאל אותם באמצעות SQL או InfluxQL. נארז מתמונת ה־Docker הרשמית של InfluxDB (Apache License 2.0). אין ממשק אינטרנט מובנה: היציאה משרתת את ה־HTTP API לכתיבה ולשאילתת נתונים. לא כלול אסימון מנהל: האימות מופעל כברירת מחדל, אך עד שתיצור את אסימון המפעיל הראשון, ה־API מקבל בקשות לא מאומתות, לכן צור את אסימון המפעיל שלך מיד לאחר ההפעלה הראשונה והשאר את היישום ברשת המקומית שלך בלבד. הנתונים מאוחסנים בתיקיית הנתונים של TOS, לכן גבה אותם יחד עם שאר נתוני ה־NAS שלך. ה־API הוא HTTP פשוט, לרשת המקומית שלך בלבד."
